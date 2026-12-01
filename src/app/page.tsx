@@ -53,7 +53,7 @@ export default function LandingPage() {
           <div className="flex items-center gap-2 shrink-0">
             <a href="/" className="shrink-0 flex items-center">
               <img
-                src="/logo.png"
+                src="/logo.jpg"
                 alt="Karya Logo"
                 className="h-24 w-auto object-contain mix-blend-multiply"
               />
