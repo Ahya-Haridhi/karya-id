@@ -100,7 +100,7 @@ function AppShellContent({
           <div className="space-y-3">
             <Link href="/home" className="flex items-center px-2">
               <img
-                src="/logo.png"
+                src="/logo.jpg"
                 alt="Karya Logo"
                 className="h-16 w-auto object-contain mix-blend-multiply"
               />
